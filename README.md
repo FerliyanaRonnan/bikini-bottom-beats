@@ -121,7 +121,7 @@ The source videos are **copyrighted** (SpongeBob SquarePants © Viacom / Nickelo
 
 | Member | Focus |
 |---|---|
-| **Ferliyana Ronnan** | Modeling & experiments: gated fusion, uncertainty, ablation, robustness, evaluation, error analysis |
-| **Arzha Dwi Ananda Anhar Wijaya** | Dataset inventory, audio/visual feature extraction, preprocessing, EDA, annotation (annotator 1) |
-| **Pandu Sakti Weldiansah** | References & theory, annotation (annotator 2), Cohen's kappa, conclusions |
-| **Fahmi Nafiandika Saputra** | Pipeline diagram, baselines (B0), documentation, presentation & video |
+| **Ferliyana Ronnan** | Modeling & experiments: gated fusion, uncertainty, ablation, robustness, evaluation, error analysis, labeling manual annotation (annotator 1), annotation (annotator 2) |
+| **Arzha Dwi Ananda Anhar Wijaya** | Dataset inventory, audio/visual feature extraction, preprocessing, EDA |
+| **Pandu Sakti Weldiansah** | References & theory, Cohen's kappa, conclusions |
+| **Fahmi Nafiandika Saputra** | Pipeline diagram, baselines (B0), documentation |
