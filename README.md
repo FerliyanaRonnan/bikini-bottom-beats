@@ -125,7 +125,3 @@ The source videos are **copyrighted** (SpongeBob SquarePants © Viacom / Nickelo
 | **Arzha Dwi Ananda Anhar Wijaya** | Dataset inventory, audio/visual feature extraction, preprocessing, EDA, annotation (annotator 1) |
 | **Pandu Sakti Weldiansah** | References & theory, annotation (annotator 2), Cohen's kappa, conclusions |
 | **Fahmi Nafiandika Saputra** | Pipeline diagram, baselines (B0), documentation, presentation & video |
-
-## 📄 License
-
-Released for educational purposes. Add a `LICENSE` file of your choice (e.g. MIT) before publishing.
