@@ -1,0 +1,10 @@
+clip_id,start_time,end_time,structure_label,annotator_id,confidence,annotation_notes
+Song_09,0.00,3.83,non_music,annotator_01,ok,
+Song_09,3.83,4.84,intro,annotator_01,ok,
+Song_09,4.84,14.89,verse,annotator_01,ok,
+Song_09,14.89,24.84,verse,annotator_01,ok,
+Song_09,24.84,29.87,non_music,annotator_01,ok,
+Song_09,29.87,47.94,verse,annotator_01,ok,
+Song_09,47.94,60.19,non_music,annotator_01,ok,
+Song_09,60.19,70.82,chorus,annotator_01,ok,
+Song_09,70.82,76.74,outro,annotator_01,ok,
